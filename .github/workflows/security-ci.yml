@@ -23,4 +23,3 @@ jobs:
         run: npm test
       - name: Dependency security check
         run: npm audit --audit-level=high
-      - name: Complete verification workflow
